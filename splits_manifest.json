@@ -1,0 +1,45 @@
+{
+  "dataset": "URL-Phish v2 (Dam & Tran, 2026), Mendeley Data, doi:10.17632/65z9twcx3r.2",
+  "n_rows_after_dedup": 115231,
+  "sha256_sorted_urls": "ed01e32312c0aacc530b1ab06891197c002a1b3e2e4f885425b13b7893c57bdb",
+  "n_splits": 5,
+  "seeds": [
+    42,
+    7,
+    2024
+  ],
+  "splitter": "StratifiedGroupKFold(shuffle=True, random_state=seed), groups=dom",
+  "n_estimators": 300,
+  "features": [
+    "url_len",
+    "dom_len",
+    "is_ip",
+    "tld_len",
+    "subdom_cnt",
+    "letter_cnt",
+    "digit_cnt",
+    "special_cnt",
+    "eq_cnt",
+    "qm_cnt",
+    "amp_cnt",
+    "dot_cnt",
+    "dash_cnt",
+    "under_cnt",
+    "letter_ratio",
+    "digit_ratio",
+    "spec_ratio",
+    "is_https",
+    "slash_cnt",
+    "entropy",
+    "path_len",
+    "query_len"
+  ],
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "imbalanced-learn": "0.14.2"
+  }
+}

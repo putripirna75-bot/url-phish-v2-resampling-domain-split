@@ -1,0 +1,7 @@
+Setting,Variant,n unit,Precision,Recall,F1,PR-AUC,MCC,FP,FN
+tanpa benign institusional (proxy),Baseline,5,93.76 ± 2.26,83.38 ± 6.83,88.20 ± 4.77,94.89 ± 2.50,86.70 ± 4.71,159.4 ± 8.0,495.4 ± 134.1
+tanpa benign institusional (proxy),SMOTE,5,91.05 ± 2.88,87.45 ± 4.64,89.20 ± 3.68,94.30 ± 2.69,87.55 ± 3.70,251.6 ± 18.1,379.0 ± 104.7
+tanpa benign institusional (proxy),SMOTE-ENN,5,86.72 ± 4.05,90.47 ± 3.68,88.55 ± 3.72,93.65 ± 3.00,86.70 ± 3.78,410.4 ± 44.3,288.4 ± 85.8
+tanpa 10 domain dominan,Baseline,5,90.17 ± 2.11,79.90 ± 2.71,84.70 ± 1.84,91.58 ± 1.86,83.53 ± 1.82,161.0 ± 8.5,383.8 ± 85.2
+tanpa 10 domain dominan,SMOTE,5,85.03 ± 2.57,85.72 ± 2.69,85.35 ± 2.28,90.48 ± 2.11,83.97 ± 2.31,280.8 ± 13.5,269.8 ± 57.6
+tanpa 10 domain dominan,SMOTE-ENN,5,77.54 ± 3.82,89.49 ± 1.94,83.06 ± 2.86,88.83 ± 2.22,81.60 ± 2.80,482.8 ± 24.1,197.2 ± 34.4
